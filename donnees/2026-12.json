@@ -1,0 +1,83 @@
+{
+ "mois": "2026-12",
+ "editions": [
+  {
+   "id": "2026-12-29-veille",
+   "type": "veille",
+   "date": "2026-12-29",
+   "note": "",
+   "sujets": [
+    {
+     "id": "2026-12-29-veille-1",
+     "theme": "securite",
+     "image": "securite-1",
+     "titre": "Windows 11 : une faille sans correctif touche les dossiers partagés",
+     "resume": "Un pirate qui intercepte le trafic du réseau peut lire, modifier ou effacer les fichiers d'un partage Windows ou d'un NAS (CVE-2026-126983). L'agence italienne de cybersécurité signale des attaques depuis le 26 décembre, ce que Microsoft ne confirme pas. Aucun correctif Windows au 28 décembre.",
+     "pratique": "Ne pas ouvrir de dossier partagé depuis un Wi-Fi public ou ouvert à tous, installer les mises à jour du NAS et surveiller Windows Update dans les prochains jours.",
+     "confirme": true,
+     "source": {
+      "nom": "GinjFo",
+      "url": "https://www.ginjfo.com/actualites/logiciels/windows-11/windows-11-faille-smb-cve-2026-126983-partage-fichiers-20261228",
+      "date": "2026-12-28"
+     }
+    },
+    {
+     "id": "2026-12-29-veille-2",
+     "theme": "windows",
+     "image": "windows-1",
+     "titre": "Office redemande de se connecter à chaque ouverture : le correctif arrive",
+     "resume": "Sur Windows, Microsoft 365 et Office 2024 peuvent réclamer le compte à chaque redémarrage des applications, à cause d'une mise à jour défectueuse. Microsoft indique le 29 décembre que la version corrigée continue de se diffuser. Prochain point prévu le 31 décembre.",
+     "pratique": "Si un client s'en plaint, mettre Office à jour (Fichier, Compte, Options de mise à jour), puis se connecter une dernière fois. Inutile de réinstaller.",
+     "confirme": true,
+     "source": {
+      "nom": "Penn, relais de l'incident Microsoft MO1588495",
+      "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html",
+      "date": "2026-12-29"
+     }
+    },
+    {
+     "id": "2026-12-29-veille-3",
+     "theme": "materiel",
+     "image": "materiel-1",
+     "titre": "Début 2027 : la mémoire monte encore un peu, les SSD devraient baisser",
+     "resume": "Selon le cabinet TrendForce, la RAM pour PC devrait encore augmenter légèrement au premier trimestre. Les prix de gros de la mémoire des SSD reculeraient de 0 à 5 %, puis davantage à partir du printemps. IDC prévoit de son côté des PC 15,7 % plus chers en moyenne en 2027.",
+     "pratique": "Attendre janvier pour acheter de la RAM a peu de chances de faire économiser. Garder une durée de validité courte sur les devis et éviter de trop stocker de SSD.",
+     "confirme": true,
+     "source": {
+      "nom": "Digital Citizen",
+      "url": "https://www.digitalcitizen.life/why-ram-and-ssd-prices-surged-in-2026-and-what-january-2027-looks-like/",
+      "date": "2026-12-29"
+     }
+    },
+    {
+     "id": "2026-12-29-veille-4",
+     "theme": "windows",
+     "image": "portable",
+     "titre": "La prochaine version de Windows 11 ne démarrera plus en ancien BIOS",
+     "resume": "Dans son bilan des fonctions abandonnées en 2026, Neowin rappelle que la prochaine grande version de Windows 11 exigera un démarrage en UEFI. Les versions actuelles continuent de marcher, et Microsoft promet un guide de conversion avant la sortie.",
+     "pratique": "Sur un PC en réparation, ouvrir msinfo32 et regarder « Mode BIOS ». S'il affiche « Hérité », prévenir le client : il faudra passer en UEFI ou rester sur la version actuelle.",
+     "confirme": true,
+     "source": {
+      "nom": "Neowin",
+      "url": "https://www.neowin.net/news/every-windows-feature-microsoft-removed-or-deprecated-in-2026/",
+      "date": "2026-12-27"
+     }
+    },
+    {
+     "id": "2026-12-29-veille-5",
+     "theme": "ia",
+     "image": "ia-2",
+     "titre": "Claude Desktop : un module caché relevait l'identité des appareils",
+     "resume": "Anthropic reconnaît un test antifraude mené du 15 au 27 décembre chez moins de 10 % des comptes individuels : numéros de série, matériel, réseau et antivirus étaient relevés. L'éditeur dit ne pas avoir lu les conversations, avoir désactivé le module et supprimer les données.",
+     "pratique": "Si Claude Desktop est installé sur un poste, vérifier qu'il est en version 20.3155.2 ou plus récente : elle retire ce code.",
+     "confirme": true,
+     "source": {
+      "nom": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+      "date": "2026-12-29"
+     }
+    }
+   ]
+  }
+ ]
+}
