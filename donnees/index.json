@@ -1,10 +1,43 @@
 {
+ "onglets": [
+  {
+   "id": "windows",
+   "nom": "Windows",
+   "themes": [
+    "windows",
+    "maj"
+   ]
+  },
+  {
+   "id": "materiel",
+   "nom": "Matériel",
+   "themes": [
+    "materiel"
+   ]
+  },
+  {
+   "id": "securite",
+   "nom": "Sécurité",
+   "themes": [
+    "securite",
+    "failles",
+    "maj",
+    "arnaques"
+   ]
+  },
+  {
+   "id": "ia",
+   "nom": "IA et outils",
+   "themes": [
+    "ia"
+   ]
+  }
+ ],
  "rubriques": [
   {
    "id": "veille",
    "nom": "Veille du soir",
    "pratique": "Pour le magasin",
-   "grouper": false,
    "maximum": 5,
    "themes": [
     {
@@ -23,31 +56,27 @@
      "id": "ia",
      "nom": "IA et outils"
     }
-   ],
-   "quand": "du mardi au samedi, en fin d'après-midi"
+   ]
   },
   {
    "id": "securite",
    "nom": "Alerte sécurité",
-   "menu": "Sécurité",
    "pratique": "Quoi faire",
-   "grouper": true,
    "maximum": 9,
    "themes": [
     {
      "id": "failles",
-     "nom": "Failles à corriger"
+     "nom": "Faille à corriger"
     },
     {
      "id": "maj",
-     "nom": "Mises à jour Windows à problème"
+     "nom": "Mise à jour Windows"
     },
     {
      "id": "arnaques",
-     "nom": "Arnaques à signaler aux clients"
+     "nom": "Arnaque en cours"
     }
-   ],
-   "quand": "le mardi matin"
+   ]
   }
  ],
  "mois": [],

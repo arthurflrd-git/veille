@@ -6,21 +6,30 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#17607a">
+<meta name="theme-color" content="#12748a">
 <title>Veille informatique</title>
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
+<a class="evitement" href="#contenu">Aller aux news</a>
 <header>
-  <nav id="menu" class="cadre" aria-label="Rubriques"></nav>
+  <div class="cadre enseigne">
+    <a class="chercher" href="#/archives">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Rechercher</span>
+    </a>
+    <a class="nom" href="#/">Veille informatique</a>
+    <p id="parution"></p>
+  </div>
+  <div class="bandeau"><nav id="menu" class="cadre" aria-label="Rubriques"></nav></div>
 </header>
-<main id="contenu" class="cadre">
+<main id="contenu" class="cadre" tabindex="-1">
   <p class="discret">Chargement des news…</p>
   <noscript>Active JavaScript dans ton navigateur pour afficher les news.</noscript>
 </main>
-<script src="appli.js"></script>
+<script src="appli.js?v=3"></script>
 </body>
 </html>

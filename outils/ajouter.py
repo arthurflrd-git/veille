@@ -11,6 +11,7 @@ Format attendu :
   "sujets": [
     {
       "theme": "windows",           # un thème de la rubrique
+      "image": "imprimante",        # facultatif : le dessin qui colle au sujet, voir la liste plus bas
       "titre": "...",
       "resume": "...",
       "pratique": "...",            # « Pour le magasin » ou « Quoi faire »
@@ -19,6 +20,14 @@ Format attendu :
     }
   ]
 }
+
+Dessins (dossier images/) : si aucun ne colle, laisser vide, un dessin du thème est mis d'office.
+  imprimante, ssd (stockage), portable (PC), telephone, prix (hausse, tarif), nuage (panne d'un
+  service en ligne), calendrier (fin de support, échéance),
+  windows-1 (fenêtres), windows-2 (applications), materiel-1 (mémoire), materiel-2 (box, Wi-Fi),
+  securite-1 (cadenas), securite-2 (bouclier), ia-1 (réseau), ia-2 (discussion),
+  failles-1 (logiciel fissuré), failles-2 (mur), maj-1 (mise à jour), maj-2 (installation bloquée),
+  arnaques-1 (hameçonnage par mail), arnaques-2 (faux SMS)
 
 Relancer le script avec la même date et le même type remplace l'édition.
 """
@@ -29,6 +38,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 DONNEES = Path(__file__).resolve().parent.parent / "donnees"
+IMAGES = DONNEES.parent / "images"
 LIMITES = {"titre": 90, "resume": 380, "pratique": 220, "note": 300}
 
 
@@ -81,6 +91,9 @@ def verifier(ed, index):
         ou = f"sujet {n}, "
         if s.get("theme") not in themes:
             erreurs.append(f"{ou}theme : {s.get('theme')!r} n'est pas dans {sorted(themes)}")
+        img = s.get("image") or ""
+        if img and img not in {f.stem for f in IMAGES.glob("*.svg")}:
+            erreurs.append(f"{ou}image : aucun dessin nommé {img!r}")
         src = s.get("source") or {}
         url = src.get("url") or ""
         morceaux = urlsplit(url) if isinstance(url, str) else urlsplit("")
@@ -92,6 +105,7 @@ def verifier(ed, index):
         propre["sujets"].append({
             "id": f"{propre['id']}-{n}",
             "theme": s.get("theme"),
+            "image": img,
             "titre": texte(s, "titre", ou, erreurs),
             "resume": texte(s, "resume", ou, erreurs),
             "pratique": texte(s, "pratique", ou, erreurs, False),

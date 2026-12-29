@@ -6,8 +6,10 @@ Site statique qui affiche une veille informatique du soir et une alerte sécurit
 - `donnees/` : les news, un fichier par mois, et `index.json` qui liste les rubriques et les jours publiés.
 - `outils/ajouter.py` : vérifie une édition puis l'ajoute aux données.
 
-Pour ajouter une rubrique au menu, ajoute-la à la liste `rubriques` de `donnees/index.json`.
+- `images/` : illustrations originales, deux par thème et quelques-unes par sujet (imprimante, prix, panne…).
+
+Pour ajouter un onglet au menu, ajoute-le à la liste `onglets` de `donnees/index.json`, avec les thèmes qu'il regroupe.
 
 Ce site est public : ne rien y mettre de personnel ni de commercial (clients, devis, stock).
 
-Police Sofia Sans, sous licence OFL (`polices/LICENCE-OFL.txt`).
+Polices Sofia Sans et Literata, sous licence OFL (voir `polices/`).
