@@ -2,6 +2,70 @@
  "mois": "2026-12",
  "editions": [
   {
+   "id": "2026-12-30-veille",
+   "type": "veille",
+   "date": "2026-12-30",
+   "note": "",
+   "sujets": [
+    {
+     "id": "2026-12-30-veille-1",
+     "theme": "securite",
+     "image": "news/2026-12-30-veille-1",
+     "titre": "Fuites de données en série : Canal+ et Monoprix préviennent leurs clients",
+     "resume": "Après E.Leclerc et Fnac Darty, les deux groupes annoncent un vol possible de noms, adresses, e-mails et téléphones, mais pas de mots de passe ni de données bancaires. Canal+ a été touché par un sous-traitant. TF1 Info compte environ 360 cyberattaques en France depuis début décembre.",
+     "pratique": "Prévenir les clients : un message qui cite leur nom ou leur adresse peut être un faux. Ne pas cliquer, passer par le site officiel et transférer les SMS douteux au 33700.",
+     "confirme": true,
+     "source": {
+      "nom": "Le Monde Informatique",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+      "date": "2026-12-30"
+     }
+    },
+    {
+     "id": "2026-12-30-veille-2",
+     "theme": "materiel",
+     "image": "news/2026-12-30-veille-2",
+     "titre": "Cartes graphiques : encore 6,6 % de hausse en décembre",
+     "resume": "Selon les relevés de LaBonneConfig chez une vingtaine de marchands en France, elles coûtent 48 % de plus qu'en août : une RTX 5060 démarre autour de 550 €. Les processeurs remontent aussi (+7,4 % sur un mois), et le Ryzen 5 7600X passe de 96 à 155 €. Chiffres de décembre provisoires.",
+     "pratique": "Revérifier le prix de la carte graphique et du processeur avant de relancer un devis de novembre, et raccourcir sa durée de validité.",
+     "confirme": true,
+     "source": {
+      "nom": "LaBonneConfig",
+      "url": "https://labonneconfig.fr/indice-prix-gpu-cpu",
+      "date": "2026-12-30"
+     }
+    },
+    {
+     "id": "2026-12-30-veille-3",
+     "theme": "ia",
+     "image": "news/2026-12-30-veille-3",
+     "titre": "Copilot : se connecter avant le 31 décembre au soir pour garder ses conversations",
+     "resume": "Microsoft fait passer Copilot sur une application mise à jour. Avec un compte personnel, il faut s'y connecter au plus tard le 31 décembre 2026 pour récupérer ses conversations et ses contenus. Ce qui n'aura pas été transféré sera ensuite supprimé définitivement.",
+     "pratique": "Si Copilot sert avec un compte personnel, ouvrir copilot.com et se connecter avec le même compte qu'avant, puis vérifier que l'historique est bien là.",
+     "confirme": true,
+     "source": {
+      "nom": "Microsoft (page d'aide consultée)",
+      "url": "https://support.microsoft.com/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+      "date": "2026-12-30"
+     }
+    },
+    {
+     "id": "2026-12-30-veille-4",
+     "theme": "windows",
+     "image": "news/2026-12-30-veille-4",
+     "titre": "Windows 11 : Microsoft promet d'améliorer la recherche de fichiers",
+     "resume": "Un responsable de Windows dit que l'indexation des fichiers est un gros chantier, sans donner de date. Dans un test de Windows Latest, l'Explorateur cherchait encore après huit minutes un fichier trouvé en une seconde par la barre des tâches. Une recherche plus rapide depuis « Ce PC » arrive par étapes.",
+     "pratique": "Fichiers introuvables chez un client : Paramètres, Confidentialité et sécurité, Recherche, puis ajouter le dossier manquant aux emplacements de recherche (un disque D:, par exemple).",
+     "confirme": true,
+     "source": {
+      "nom": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/",
+      "date": "2026-12-29"
+     }
+    }
+   ]
+  },
+  {
    "id": "2026-12-29-veille",
    "type": "veille",
    "date": "2026-12-29",
