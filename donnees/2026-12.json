@@ -2,6 +2,70 @@
  "mois": "2026-12",
  "editions": [
   {
+   "id": "2026-12-31-veille",
+   "type": "veille",
+   "date": "2026-12-31",
+   "note": "",
+   "sujets": [
+    {
+     "id": "2026-12-31-veille-1",
+     "theme": "securite",
+     "image": "news/2026-12-31-veille-1",
+     "titre": "Le site des impôts est fermé jusqu'au lundi 4 janvier, PayFiP ne répond plus",
+     "resume": "Le fisc a coupé impots.gouv.fr par précaution face aux cyberattaques : espaces particuliers et professionnels, messagerie et formulaires sont inaccessibles. Aucune intrusion n'y a été annoncée. Des tolérances sont prévues pour les démarches et paiements touchés, sans détail pour l'instant.",
+     "pratique": "Prévoir au 4 janvier ce qui passe par l'espace professionnel et garder une capture de la page fermée. Se méfier des mails ou SMS « impôts » qui proposent un lien pour payer.",
+     "confirme": true,
+     "source": {
+      "nom": "Selectra",
+      "url": "https://selectra.info/telecom/actualites/marche/site-impots-2026-ferme-4-janvier-cyberattaques",
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "id": "2026-12-31-veille-2",
+     "theme": "securite",
+     "image": "news/2026-12-31-veille-2",
+     "titre": "France Titres (ex-ANTS) piraté : des données personnelles ont pu être volées",
+     "resume": "Le ministère de l'Intérieur confirme une compromission de données après une intrusion chez France Titres. Les demandes de permis de conduire en ligne sont suspendues depuis mercredi soir et des vérifications sont en cours. L'ampleur du vol n'est pas confirmée.",
+     "pratique": "De faux SMS sur le permis, la carte grise ou une amende sont à craindre. Conseiller aux clients de ne jamais payer ni envoyer une pièce d'identité depuis un lien reçu.",
+     "confirme": true,
+     "source": {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html",
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "id": "2026-12-31-veille-3",
+     "theme": "materiel",
+     "image": "news/2026-12-31-veille-3",
+     "titre": "Mémoire : le prix de gros de la DDR5 baisse pour la première fois depuis des mois",
+     "resume": "Du nouveau depuis notre news du 29 décembre : TrendForce relève 9,8 % de baisse en décembre sur les puces DDR5, et 20,8 % en deux mois sur la mémoire des SSD. Pour début 2027, le cabinet n'attend plus que 0 à 5 % de hausse de la RAM pour PC, contre 3 à 8 % avant. En magasin, les barrettes n'ont pas encore suivi.",
+     "pratique": "Éviter de stocker de la RAM ou des SSD au prix fort : acheter au fil des commandes. Ne pas promettre de baisse rapide aux clients, elle mettra du temps à arriver en rayon.",
+     "confirme": true,
+     "source": {
+      "nom": "Wccftech",
+      "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/",
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "id": "2026-12-31-veille-4",
+     "theme": "windows",
+     "image": "news/2026-12-31-veille-4",
+     "titre": "PC neuf : Windows 11 ne copie plus les fichiers d'un ancien PC par le réseau",
+     "resume": "Dans son bilan des fonctions supprimées en 2026, Windows Latest rappelle que le transfert direct entre deux PC a disparu cet automne. Microsoft renvoie vers Sauvegarde Windows, qui passe par OneDrive et ses 5 Go gratuits.",
+     "pratique": "Pour installer un PC neuf chez un client, prévoir un disque externe ou une copie manuelle par le réseau, et compter ce temps dans le devis : 5 Go suffisent rarement.",
+     "confirme": true,
+     "source": {
+      "nom": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/30/windows-11-lost-its-local-pc-to-pc-transfer-tool-to-onedrive-in-2026-and-microsoft-deprecated-11-more-features-from-legacy-bios-boot-to-powershell-5-1/",
+      "date": "2026-12-30"
+     }
+    }
+   ]
+  },
+  {
    "id": "2026-12-30-veille",
    "type": "veille",
    "date": "2026-12-30",
