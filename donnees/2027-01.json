@@ -1,0 +1,69 @@
+{
+ "mois": "2027-01",
+ "editions": [
+  {
+   "id": "2027-01-01-veille",
+   "type": "veille",
+   "date": "2027-01-01",
+   "note": "",
+   "sujets": [
+    {
+     "id": "2027-01-01-veille-1",
+     "theme": "securite",
+     "image": "news/2027-01-01-veille-1",
+     "titre": "Permis, carte grise, amendes : les sites de l'Intérieur fermés trois jours",
+     "resume": "Du nouveau après le piratage de France Titres : le ministère a coupé jeudi tous ses sites ouverts au public, y compris la plainte en ligne. Ils rouvriront petit à petit. Le nombre de victimes n'est pas encore connu, et les 120 millions de lignes revendiquées par un pirate ne sont pas confirmées.",
+     "pratique": "Prévenir les clients : un SMS qui demande de payer ou d'envoyer un passeport pour débloquer un dossier est une arnaque, à supprimer. Une plainte reste possible au commissariat ou à la gendarmerie.",
+     "confirme": true,
+     "source": {
+      "nom": "Clubic",
+      "url": "https://www.clubic.com/actualite-646414-france-titres-ants-piratage-permis-carte-grise-passeport-sites-fermes-trois-jours.html",
+      "date": "2027-01-01"
+     }
+    },
+    {
+     "id": "2027-01-01-veille-2",
+     "theme": "windows",
+     "image": "news/2027-01-01-veille-2",
+     "titre": "Windows n'ouvrira plus les disques externes en ReFS à partir du 12 janvier",
+     "resume": "La mise à jour de sécurité de janvier bloquera par défaut les disques USB formatés en ReFS, un usage que Microsoft ne prend pas en charge. Les fichiers ne sont pas effacés, et un administrateur peut lever le blocage. Les disques dans un autre format, comme NTFS ou exFAT, ne sont pas visés.",
+     "pratique": "Si le disque externe d'un client ne s'ouvre plus après le 12 janvier, regarder son format avant de le croire en panne. Mieux vaut copier les fichiers d'un disque ReFS avant la mise à jour.",
+     "confirme": true,
+     "source": {
+      "nom": "WinCentral",
+      "url": "https://thewincentral.com/windows-11-january-2027-update-kb-release-date-refs/",
+      "date": "2027-01-01"
+     }
+    },
+    {
+     "id": "2027-01-01-veille-3",
+     "theme": "materiel",
+     "image": "news/2027-01-01-veille-3",
+     "titre": "Les smartphones à moins de 200 dollars vont se faire plus rares en 2027",
+     "resume": "Le cabinet Omdia prévoit qu'ils ne pèseront plus qu'un quart des livraisons mondiales, contre quatre sur dix en 2025, à cause du prix de la mémoire. Le prix moyen monterait à 636 dollars, un record. Ce sont des prévisions mondiales, pas des prix relevés en France.",
+     "pratique": "Un client au petit budget aura moins de choix en neuf : réparer son téléphone ou passer au reconditionné peut devenir plus intéressant.",
+     "confirme": true,
+     "source": {
+      "nom": "L'Éclaireur Fnac",
+      "url": "https://leclaireur.fnac.com/article/706244-les-smartphones-pas-chers-vont-se-faire-plus-rares-en-2027/",
+      "date": "2026-12-31"
+     }
+    },
+    {
+     "id": "2027-01-01-veille-4",
+     "theme": "windows",
+     "image": "news/2027-01-01-veille-4",
+     "titre": "Windows 11 : le Gestionnaire de périphériques va être modernisé, sans date",
+     "resume": "Microsoft dit travailler sur la vieille console qui contient aussi la Gestion des disques. Avant cela, sa nouvelle interface doit réussir à afficher autant d'informations à l'écran que l'ancienne. Aucune date de sortie n'est annoncée.",
+     "pratique": "Rien ne change pour l'instant dans les dépannages.",
+     "confirme": true,
+     "source": {
+      "nom": "Windows Latest",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-11-could-get-a-new-look-as-microsoft-prepares-to-modernize-the-console-behind-device-manager-and-disk-management-but-winui-needs-work-first/",
+      "date": "2027-01-01"
+     }
+    }
+   ]
+  }
+ ]
+}
